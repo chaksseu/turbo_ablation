@@ -1,0 +1,26 @@
+clip @ git+https://github.com/openai/CLIP.git
+einops
+numpy
+open-clip-torch
+opencv-python
+pillow
+scipy
+timm
+tokenizers
+wandb
+torchaudio
+torchdata
+torchmetrics
+huggingface-hub
+tqdm
+transformers
+urllib3
+xformers
+streamlit-keyup
+lpips
+clean-fid
+peft
+dominate
+diffusers
+gradio
+vision_aided_loss
